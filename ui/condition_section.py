@@ -69,7 +69,7 @@ def main_condition(builder,visualizer):
 
         기준_대출 = {
             '대출과목': loan_condition(loan_type1,"기준대출과목"),
-            '지급능력_구간': st.selectbox("지급능력_구간", options=CommonCode.지급능력.items(),format_func=lambda x: f"{x} - {CommonCode.지급능력[x]}",key="기준_지급구간"),
+            '지급능력_구간': st.selectbox("지급능력_구간", options=list(CommonCode.지급능력.keys()),format_func=lambda x: f"{x} - {CommonCode.지급능력[x]}",key="기준_지급구간"),
             '대출금액(천원)': st.slider("대출금액(천원)", 1000, 1000000, 20000, step=1000, key="기준대출금액"),
             '금리': st.slider("금리(%)", 1.0, 15.0, 5.0)
         }
@@ -80,7 +80,7 @@ def main_condition(builder,visualizer):
 
         비교_대출 = {
             '대출과목': loan_condition(loan_type2,"비교대출과목"),
-            '지급능력_구간': st.selectbox("지급능력_구간", options=CommonCode.지급능력.items(),format_func=lambda x: f"{x} - {CommonCode.지급능력[x]}",key="비교_지급구간"),
+            '지급능력_구간': st.selectbox("지급능력_구간", options=list(CommonCode.지급능력.keys()),format_func=lambda x: f"{x} - {CommonCode.지급능력[x]}",key="비교_지급구간"),
             '대출금액(천원)': st.slider("대출금액(천원)", 1000, 1000000, 30000, step=1000, key="비교대출금액"),
             '금리': st.slider("금리(%)", 1.0, 15.0, 7.0, key="비교4")
         }

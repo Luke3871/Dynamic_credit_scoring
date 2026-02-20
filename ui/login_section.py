@@ -13,7 +13,7 @@ def hash_password(password):
 
 # yaml 파일로부터 사용자 정보 로드
 def load_users(yaml_path='users.yaml'):
-    with open(yaml_path, 'r') as f:
+    with open(yaml_path, 'r', encoding='utf-8') as f:
         return yaml.safe_load(f)
 
 # 로그인 함수 구현
