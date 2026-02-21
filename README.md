@@ -74,14 +74,13 @@ $$
 
 ---
 
-## 📊 시각화 슬라이드
+## 📄 프로젝트 기획서
 
-- [데이터 분포 시각화]
-https://docs.google.com/presentation/d/1v_GPHuICVvLx6m1Yvaqh9ZcXvozIiHZHRpG-VbFSSFo/edit?usp=sharing
+[📄 프로젝트 기획서 보기](https://drive.google.com/file/d/10XUA10UB2WPcWsS_TnbOqLMCRjYbjD6M/view?usp=sharing)
 
 ---
 
-## 시연연상
+## 시연영상
 [![Video Label](http://img.youtube.com/vi/QAn6n9Ik5DE/0.jpg)](https://youtu.be/QAn6n9Ik5DE)
 
 ---
@@ -99,4 +98,5 @@ https://docs.google.com/presentation/d/1v_GPHuICVvLx6m1Yvaqh9ZcXvozIiHZHRpG-VbFS
 ![Image](https://github.com/user-attachments/assets/d2010ee2-8283-4745-8e01-d2bb5faf1c64)
 ![Image](https://github.com/user-attachments/assets/54f83a97-47ea-4678-8208-a818b0eec211)
 ![Image](https://github.com/user-attachments/assets/bbdac745-35f5-4a91-a74d-d3f4e6217f0a)
+
 ---
